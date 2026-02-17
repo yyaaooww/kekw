@@ -1,0 +1,13 @@
+output_dir: ${DERIVED_SOURCES_DIR}
+
+xcassets:
+  inputs:
+    - Media.xcassets
+  outputs:
+      templateName: swift5
+      output: Media.generated.swift
+      params:
+        forceProvidesNamespaces: true
+        publicAccess: true
+        enumName: CompanionMedia
+        imageTypeName: CompanionImageAsset
